@@ -1,5 +1,5 @@
 # Hey, I'm Mihail 👋
-I'm a self-driven developer from Bulgaria, currently focused on building real products and leveling up my full-stack skills.
+I'm a self-driven developer from Bulgaria, currently focused on building real products and leveling up my backend skills.
 
 ---
 
